@@ -1,0 +1,13 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[server]
+runOnSave = true
+
+[client]
+toolbarMode = "developer"
+
+[theme]
+primaryColor = "#76b900"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#262730"
+textColor = "#fafafa"
+font = "sans serif"
